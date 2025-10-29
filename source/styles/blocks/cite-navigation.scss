@@ -1,0 +1,16 @@
+.cite-navigation {
+  @media (max-width: $mobile-width-only) {
+    display: none;
+  }
+}
+
+.cite-navigation__list {
+  display: flex;
+
+  margin: 0;
+  padding: 0;
+}
+
+.cite-navigation__item {
+  list-style-type: none;
+}

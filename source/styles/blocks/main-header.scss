@@ -1,0 +1,24 @@
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 60px;
+  @include mobile-tablet-width-padding;
+
+  background-color: $basic-white;
+  color: #ffffff;
+
+
+  @media (min-width: $tablet-width) {
+    min-height: 80px;
+  }
+
+  @media (min-width: $desktop-width) {
+    @include desktop-width-padding;
+  }
+}
+
+.main-header__nav {
+  margin-left: auto;
+}

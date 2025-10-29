@@ -9,48 +9,45 @@
     <script src="scripts/index.js" defer></script>
   </head>
   <body class="page__body">
-    <header class="header">
-      <nav>
-        <a href="#">
-          <img/>
-        </a>
-        <ul>
-          <li>
-            <a href="">
-              Главная
-            </a>
+    <header class="main-header" data-test="header">
+      <a class="main-header__logo" href="#">
+        <picture>
+          <source width="170" height="36" type="image/svg+xml" media="(min-width: 1440px)" srcset="images/logo-desktop.svg">
+          <source width="82" height="36" type="image/svg+xml" media="(min-width: 768px)" srcset="images/logo-tablet.svg">
+          <img class="main-header__logo-image" width="32" height="36" src="images/logo-mobile.svg" alt="Логотип Drink2Go.">
+        </picture>
+      </a>
+
+      <nav class="main-header__nav cite-navigation">
+        <ul class="cite-navigation__list">
+          <li class="cite-navigation__item">
+            <a href="#">Главная</a>
           </li>
-          <li>
-            <a href="">
-              Каталог
-            </a>
+          <li class="cite-navigation__item">
+            <a href="#">Каталог</a>
           </li>
-          <li>
-            <a href="">
-              Доставка
-            </a>
+          <li class="cite-navigation__item">
+            <a href="#">Доставка</a>
           </li>
-          <li>
-            <a href="">
-              О нас
-            </a>
-          </li>
-          <li>
-            <a href="">
-              Войти
-            </a>
-          </li>
-          <li>
-            <a href="">
-              Корзина
-            </a>
+          <li class="cite-navigation__item">
+            <a href="#">О нас</a>
           </li>
         </ul>
       </nav>
+
+      <ul class="main-header__user-nav user-nav">
+        <li class="user-nav__item user-nav__item--login">
+          <a href="#">Войти</a>
+        </li>
+        <li class="user-nav__item user-nav__item--cart">
+          <a href="#">Корзина</a>
+        </li>
+        <button class="user-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+      </ul>
     </header>
     <main class="main-container">
       <h1 class="visually-hidden">Интернет-магазин кофейных напитков</h1>
-      <section>
+      <section data-test="hero">
         <h2 class="visually-hidden">Новинки</h2>
         <ul>
           <li>
@@ -67,10 +64,11 @@
         </ul>
 
       </section>
-      <section></section>
-      <section></section>
+      <section data-test="features"></section>
+      <section data-test="catalog"></section>
+      <section data-test="map"></section>
     </main>
-    <footer>
+    <footer data-test="footer">
       <p>проверка</p>
 
     </footer>

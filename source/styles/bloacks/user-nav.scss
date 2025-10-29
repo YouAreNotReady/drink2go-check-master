@@ -1,0 +1,74 @@
+.user-nav {
+  position: relative;
+
+  display: flex;
+
+  margin: 0;
+  padding: 0;
+
+   @media (max-width: $mobile-width-only) {
+    padding-right: 40px;
+  }
+}
+
+.user-nav__item {
+  position: relative;
+
+  font-size: 0;
+  list-style-type: none;
+
+  &::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: block;
+    width: 16px;
+    height: 16px;
+
+    content: "";
+
+    pointer-events: none;
+  }
+
+  &--login::after {
+    background-image: url("../../icons/user-icon.svg");
+  }
+
+  &--cart::after {
+    background-image: url("../../icons/cart-icon.svg");
+  }
+}
+
+.user-nav__item a {
+  display: block;
+  min-width: 60px;
+  min-height: 60px;
+  padding: 22px;
+}
+
+.user-nav__toggle {
+  position: absolute;
+  top: 50%;
+  right: -20px;
+  transform: translateY(-50%);
+
+  display: block;
+  min-width: 60px;
+  min-height: 60px;
+  padding: 22px;
+
+  border: none;
+  background-color: transparent;
+
+  background-image: url("../../icons/stack.svg#icon-burger");
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+
+  @media (min-width: $tablet-width) {
+    display: none;
+  }
+}
