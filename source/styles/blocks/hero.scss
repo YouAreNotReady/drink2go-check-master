@@ -1,0 +1,119 @@
+.hero {
+  background-color: $bg-flat-white;
+}
+
+.hero__list {
+  display: flex;
+  flex-direction: column;
+
+  margin: 0;
+  padding: 0;
+}
+
+.hero__item {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  list-style-type: none;
+}
+
+.hero__new-tag {
+  margin-bottom: 4px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  text-transform: uppercase;
+  color: $basic-primary;
+}
+
+.hero__title {
+  margin: 0;
+  margin-bottom: 10px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 48px;
+  text-align: center;
+  color: $basic-black;
+}
+
+.hero__description {
+  margin: 0;
+  margin-bottom: 20px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+  color: $basic-black;
+}
+
+.hero__buy-wrapper {
+  display: flex;
+  align-items: center;
+
+  width: 230px;
+  min-height: 40px;
+  margin-bottom: 60px;
+}
+
+.hero__old-price {
+  display: block;
+  margin-right: 6px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  text-decoration-line: line-through;
+  color: $basic-primary;
+}
+
+.hero__new-price {
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 32px;
+  color: $basic-black;
+}
+
+.hero__buy-button {
+  min-height: 40px;
+  margin-left: auto;
+  padding: 8px 20px;
+
+  background-color: $basic-primary;
+  border: none;
+  border-radius: 4px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: $basic-white;
+}
+
+.hero__product-image-wrapper {
+  @media (max-width: $mobile-width-only) {
+    order: -1;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+}
+
+.hero__product-image {
+  display: block;
+}

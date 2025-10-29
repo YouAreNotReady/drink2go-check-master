@@ -2,9 +2,11 @@
 <html class="page" lang="ru">
   <head>
     <meta charset="UTF-8">
-    <title>Название проекта</title>
+    <title>Drink2Go</title>
+    <link rel="preload" href="styles/styles.css" as="style" crossorigin="anonymous">
+    <link rel="preload" href="fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="fonts/Montserrat-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="preload" href="#" type="font/woff2" as="font">
     <link rel="stylesheet" href="styles/styles.css">
     <script src="scripts/index.js" defer></script>
   </head>
@@ -47,22 +49,57 @@
     </header>
     <main class="main-container">
       <h1 class="visually-hidden">Интернет-магазин кофейных напитков</h1>
-      <section data-test="hero">
-        <h2 class="visually-hidden">Новинки</h2>
-        <ul>
-          <li>
-            <h3>Декаф Флэт Уайт</h3>
-            <p>Свежесваренный кофе без кофеина из Эфиопии с натуральным фермерским молоком — то, что нужно для расслабления после тяжёлого рабочего дня</p>
-            <div>
-              <span>295₽</span>
-              <span>225₽</span>
-              <button type="button"></button>
-            </div>
-          </li>
-          <!-- <li></li>
-          <li></li> -->
-        </ul>
+      <section class="hero" data-test="hero">
+        <div class="page__container">
+          <h2 class="visually-hidden">Новинки</h2>
+          <div class="slider">
+            <ul class="hero__list">
+              <li class="hero__item">
+                <span class="hero__new-tag">Новинка!</span>
+                <h3 class="hero__title">Декаф Флэт Уайт</h3>
+                <p class="hero__description">Свежесваренный кофе без кофеина из Эфиопии с натуральным фермерским молоком — то, что нужно для расслабления после тяжёлого рабочего дня</p>
+                <div class="hero__buy-wrapper">
+                  <span class="hero__old-price">295₽</span>
+                  <span class="hero__new-price">225₽</span>
+                  <button class="hero__buy-button" type="button">Заказать</button>
+                </div>
 
+                <div class="hero__product-image-wrapper">
+                  <picture>
+                    <source width="600" height="600" type="image/webp" media="(min-width: 1440px)" srcset="images/flat-white-desktop@1x.webp 1x, images/flat-white-desktop@2x.webp 2x">
+                    <source width="476" height="476" type="image/webp" media="(min-width: 768px)" srcset="images/flat-white-tablet@1x.webp 1x, images/flat-white-tablet@2x.webp 2x">
+                    <source width="280" height="280" type="image/webp" srcset="images/flat-white-mobile@1x.webp 1x, images/flat-white-mobile@2x.webp 2x">
+                    <source width="600" height="600" type="image/png" media="(min-width: 1440px)" srcset="images/flat-white-desktop@1x.png 1x, images/flat-white-desktop@2x.png 2x">
+                    <source width="476" height="476" type="image/png" media="(min-width: 768px)" srcset="images/flat-white-tablet@1x.png 1x, images/flat-white-tablet@2x.png 2x">
+                    <img class="hero__product-image" width="280" height="280" src="images/flat-white-mobile@1x.png" srcset="images/flat-white-mobile@2x.png 2x" alt="Изображение товара.">
+                  </picture>
+                </div>
+              </li>
+
+              <!-- <li class="hero__item">
+                <h3 class="hero__title">Лавандовый Латте</h3>
+                <p class="hero__description">Невероятное сочетание перуанской высокогорной арабики с молоком ламы и лавандовым сиропом унесёт вас прямо на вершину Радужных гор</p>
+                <div class="buy-wrapper">
+                  <span class="buy-wrapper__old-price">285₽</span>
+                  <span class="buy-wrapper__new-price">265₽</span>
+                  <button class="buy-wrapper__button" type="button">Заказать</button>
+                </div>
+              </li>
+
+              <li class="hero__item">
+                <h3 class="hero__title">Тройной Эспрессо</h3>
+                <p class="hero__description">Мощнее укола адреналина, чернее самой тёмной ночи, этот тройной эспрессо из Колумбии покажет вам, что такое настоящая бодрость</p>
+                <div class="buy-wrapper">
+                  <span class="buy-wrapper__old-price">395₽</span>
+                  <span class="buy-wrapper__new-price">375₽</span>
+                  <button class="buy-wrapper__button" type="button">Заказать</button>
+                </div>
+              </li> -->
+            </ul>
+            <button class="slider-button-prev slider__button" type="button"><span class="visually-hidden">Предыдущий слайд</span></button>
+            <button class="slider-button-next slider__button slider__button--forward" type="button"><span class="visually-hidden">Следующий слайд</span></button>
+          </div>
+        </div>
       </section>
       <section data-test="features"></section>
       <section data-test="catalog"></section>
@@ -70,7 +107,6 @@
     </main>
     <footer data-test="footer">
       <p>проверка</p>
-
     </footer>
   </body>
 </html>

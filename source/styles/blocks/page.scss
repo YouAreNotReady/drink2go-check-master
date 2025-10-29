@@ -11,3 +11,25 @@
   min-height: 100%;
   margin: 0 auto;
 }
+
+.page__container {
+  box-sizing: content-box;
+
+  min-width: 280px;
+  max-width: 280px;
+
+  @include mobile-tablet-width-padding;
+  margin: 0 auto;
+
+  @media (min-width: $tablet-width) {
+    min-width: 728px;
+    max-width: 728px;
+  }
+
+  @media (min-width: $desktop-width) {
+    min-width: 1360px;
+    max-width: 1360px;
+
+    @include desktop-width-padding;
+  }
+}
