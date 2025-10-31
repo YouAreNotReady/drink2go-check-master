@@ -55,7 +55,7 @@
           <div class="slider">
             <ul class="hero__list">
               <li class="hero__item">
-                <span class="hero__new-tag">Новинка!</span>
+                <span class="badge hero__badge">Новинка!</span>
                 <h3 class="hero__title">Декаф Флэт Уайт</h3>
                 <p class="hero__description">Свежесваренный кофе без кофеина из Эфиопии с натуральным фермерским молоком — то, что нужно для расслабления после тяжёлого рабочего дня</p>
                 <div class="hero__buy-wrapper">
@@ -77,22 +77,46 @@
               </li>
 
               <!-- <li class="hero__item">
+                <span class="badge hero__badge">Новинка!</span>
                 <h3 class="hero__title">Лавандовый Латте</h3>
                 <p class="hero__description">Невероятное сочетание перуанской высокогорной арабики с молоком ламы и лавандовым сиропом унесёт вас прямо на вершину Радужных гор</p>
-                <div class="buy-wrapper">
-                  <span class="buy-wrapper__old-price">285₽</span>
-                  <span class="buy-wrapper__new-price">265₽</span>
-                  <button class="buy-wrapper__button" type="button">Заказать</button>
+                <div class="hero__buy-wrapper">
+                  <span class="hero__old-price">285₽</span>
+                  <span class="hero__new-price">265₽</span>
+                  <button class="hero__buy-button" type="button">Заказать</button>
                 </div>
-              </li>
 
-              <li class="hero__item">
+                <div class="hero__product-image-wrapper">
+                  <picture>
+                    <source width="600" height="600" type="image/webp" media="(min-width: 1440px)" srcset="images/lavender-desktop@1x.webp 1x, images/lavender-desktop@2x.webp 2x">
+                    <source width="476" height="476" type="image/webp" media="(min-width: 768px)" srcset="images/lavender-tablet@1x.webp 1x, images/lavender-tablet@2x.webp 2x">
+                    <source width="280" height="280" type="image/webp" srcset="images/lavender-mobile@1x.webp 1x, images/lavender-mobile@2x.webp 2x">
+                    <source width="600" height="600" type="image/png" media="(min-width: 1440px)" srcset="images/lavender-desktop@1x.png 1x, images/lavender-desktop@2x.png 2x">
+                    <source width="476" height="476" type="image/png" media="(min-width: 768px)" srcset="images/lavender-tablet@1x.png 1x, images/lavender-tablet@2x.png 2x">
+                    <img class="hero__product-image" width="280" height="280" src="images/lavender-mobile@1x.png" srcset="images/lavender-mobile@2x.png 2x" alt="Изображение товара.">
+                  </picture>
+                </div>
+              </li> -->
+
+              <!-- <li class="hero__item">
+                <span class="badge hero__badge">Новинка!</span>
                 <h3 class="hero__title">Тройной Эспрессо</h3>
                 <p class="hero__description">Мощнее укола адреналина, чернее самой тёмной ночи, этот тройной эспрессо из Колумбии покажет вам, что такое настоящая бодрость</p>
-                <div class="buy-wrapper">
-                  <span class="buy-wrapper__old-price">395₽</span>
-                  <span class="buy-wrapper__new-price">375₽</span>
-                  <button class="buy-wrapper__button" type="button">Заказать</button>
+                <div class="hero__buy-wrapper">
+                  <span class="hero__old-price">395₽</span>
+                  <span class="hero__new-price">375₽</span>
+                  <button class="hero__buy-button" type="button">Заказать</button>
+                </div>
+
+                <div class="hero__product-image-wrapper">
+                  <picture>
+                    <source width="600" height="600" type="image/webp" media="(min-width: 1440px)" srcset="images/espresso-desktop@1x.webp 1x, images/espresso-desktop@2x.webp 2x">
+                    <source width="476" height="476" type="image/webp" media="(min-width: 768px)" srcset="images/espresso-tablet@1x.webp 1x, images/espresso-tablet@2x.webp 2x">
+                    <source width="280" height="280" type="image/webp" srcset="images/espresso-mobile@1x.webp 1x, images/espresso-mobile@2x.webp 2x">
+                    <source width="600" height="600" type="image/png" media="(min-width: 1440px)" srcset="images/espresso-desktop@1x.png 1x, images/espresso-desktop@2x.png 2x">
+                    <source width="476" height="476" type="image/png" media="(min-width: 768px)" srcset="images/espresso-tablet@1x.png 1x, images/espresso-tablet@2x.png 2x">
+                    <img class="hero__product-image" width="280" height="280" src="images/espresso-mobile@1x.png" srcset="images/espresso-mobile@2x.png 2x" alt="Изображение товара.">
+                  </picture>
                 </div>
               </li> -->
             </ul>
@@ -101,7 +125,32 @@
           </div>
         </div>
       </section>
-      <section data-test="features"></section>
+
+      <section class="features" data-test="features">
+        <div class="page__container">
+          <span class="badge features__badge">Преимущества</span>
+          <h2 class="features__main-title">Главные причины выбрать Drink2Go</h2>
+          <ul class="features__list">
+            <li class="features__item">
+              <h3 class="features__title features__title--speed">Скорость</h3>
+              <p class="features__description">Готовый напиток всегда под рукой — просто открой банку</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title features__title--fit">Удобство</h3>
+              <p class="features__description">Легко помещается и в карман, и в маленькую сумочку</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title features__title--energy">Бодрость</h3>
+              <p class="features__description">Сбалансированная доза кофеина даст мощный заряд энергии</p>
+            </li>
+            <li class="features__item">
+              <h3 class="features__title features__title--ecology">Экологичность</h3>
+              <p class="features__description">Вся упаковка сделана из перерабатываемых материалов</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <section data-test="catalog"></section>
       <section data-test="map"></section>
     </main>
