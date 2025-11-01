@@ -1,0 +1,80 @@
+.noUi-target {
+  height: 4px;
+  width: 280px;
+  margin-top: 30px;
+  margin-bottom: 34px;
+
+  border: none;
+  border-radius: 0;
+}
+
+.noUi-handle {
+  max-width: 24px;
+  max-height: 24px;
+
+  border: 2px solid $lighter-primary;
+  border-radius: 50%;
+}
+
+.noUi-horizontal .noUi-handle {
+  top: -10px;
+}
+
+.noUi-handle::before,
+.noUi-handle::after {
+  content: none;
+}
+
+.noUi-connects {
+  border-radius: 0;
+  background-color: $light-gray;
+}
+
+.noUi-connect {
+  border-radius: 0;
+  background-color: $lighter-primary;
+}
+
+.no-ui-slider__inputs-wrapper {
+  position: relative;
+
+  display: flex;
+  justify-content: space-between;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+
+    display: block;
+    width: 8px;
+    height: 2px;
+
+    background-color: $basic-gray;
+  }
+}
+
+.no-ui-slider__input {
+  width: 118px;
+  padding: 8px 10px;
+
+  border: 2px solid $lighter-primary;
+  border-radius: 4px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: $basic-black;
+
+
+  &::placeholder {
+    color: $basic-gray;
+  }
+}
+

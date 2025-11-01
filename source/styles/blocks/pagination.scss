@@ -1,0 +1,71 @@
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  min-height: 40px;
+  max-height: 40px;
+  margin: 0;
+  margin-bottom: 44px;
+  padding: 0;
+}
+
+.pagination__item {
+  max-height: 40px;
+
+  list-style-type: none;
+}
+
+.pagination__link {
+  display: block;
+  min-width: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  padding: 8px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  color: $basic-primary;
+  text-decoration: none;
+
+  &--current {
+    font-weight: 600;
+    color: $basic-black;
+  }
+}
+
+.pagination__link:not(.pagination__link--current) {
+  background-color: $basic-white;
+}
+
+
+@media (max-width: $mobile-width-only) {
+  .pagination__item:first-child .pagination__link,
+  .pagination__item:last-child .pagination__link {
+    padding: 15px;
+
+    font-size: 0;
+
+    &::before {
+      content: "";
+      display: block;
+      width: 10px;
+      height: 10px;
+
+      background-image: url("../../icons/tick.svg");
+      background-position: center;
+      background-repeat: no-repeat
+    }
+  }
+
+  .pagination__item:first-child .pagination__link::before {
+    transform: rotate(90deg);
+  }
+
+  .pagination__item:last-child .pagination__link::before {
+    transform: rotate(-90deg);
+  }
+}

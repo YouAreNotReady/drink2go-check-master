@@ -17,3 +17,55 @@
   padding-right: 40px;
   padding-left: 40px;
 }
+
+@mixin primary-button {
+  background-color: $basic-primary;
+
+  border: none;
+  border-radius: 4px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 400;
+  color: $basic-white;
+
+  &:focus,
+  &:hover {
+    background-color: $lighter-primary;
+  }
+
+  &:active {
+    background-color: $darker-primary;
+  }
+
+  &:disabled {
+    background-color: $basic-gray;
+  }
+}
+
+@mixin secondary-button {
+  background-color: $basic-white;
+
+  border: none;
+  border-radius: 4px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 400;
+  color: $basic-primary;
+
+  &:focus,
+  &:hover {
+    background-color: $lighter-primary;
+
+    color: $basic-white;
+  }
+
+  &:active {
+    background-color: $darker-primary;
+  }
+
+  &:disabled {
+    background-color: $light-gray;
+  }
+}
