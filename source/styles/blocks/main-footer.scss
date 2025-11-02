@@ -72,8 +72,18 @@
   }
 }
 
+.main-footer__logo {
+  flex-shrink: 0;
+}
+
 .main-footer__logo-image {
   display: block;
+  width: 82px;
+  height: 36px;
+
+  @media (min-width: $tablet-width) {
+    width: 170px;
+  }
 
   @media (min-width: $desktop-width) {
     margin-bottom: 10px;
@@ -99,6 +109,7 @@
 
 .main-footer__socials-list {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   margin: 0;
   padding: 0;

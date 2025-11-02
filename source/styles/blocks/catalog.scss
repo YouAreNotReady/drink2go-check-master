@@ -44,7 +44,7 @@
   .catalog__grid-wrapper {
     display: grid;
     grid-template-columns: 318px 1fr;
-    grid-template-rows: 32px 1fr;
+    grid-template-rows: 32px repeat(auto-fit, minmax(460px, 1fr));
     column-gap: 30px;
     row-gap: 26px;
   }
@@ -108,13 +108,15 @@
   padding: 0;
 
   @media (min-width: $tablet-width) {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px;
     margin-bottom: 70px;
   }
 
   @media (min-width: $desktop-width) {
-    grid-template-columns: 1fr 1fr 1fr;
+    align-items: start;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: min-content;
     grid-column: 2 / -1;
 
     margin-bottom: 60px;

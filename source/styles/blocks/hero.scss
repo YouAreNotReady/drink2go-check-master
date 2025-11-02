@@ -178,4 +178,13 @@
 
 .hero__product-image {
   display: block;
+  max-height: 280px;
+
+  @media (min-width: $tablet-width) {
+    max-height: 476px;
+  }
+
+  @media (min-width: $desktop-width) {
+    max-height: 600px;
+  }
 }

@@ -10,8 +10,7 @@
   margin: 0;
   padding: 0;
 
-  @media (min-width: $desktop-width) {
-    gap: 20px;
+  @media (min-width: $tablet-width) {
     max-width: 500px;
   }
 

@@ -17,10 +17,29 @@
   }
 }
 
+.main-header__logo {
+  flex-shrink: 0;
+}
+
+.main-header__logo-image {
+  display: block;
+  width: 32px;
+  height: 36px;
+
+  @media (min-width: $tablet-width) {
+    width: 82px;
+  }
+
+  @media (min-width: $desktop-width) {
+    width: 170px;
+  }
+}
+
 .main-header__logo-text {
   display: none;
 
   @media (min-width: $desktop-width) {
+    flex-shrink: 0;
     display: block;
     width: 126px;
     margin: 0;
@@ -40,9 +59,11 @@
 
   @media (min-width: $tablet-width) {
     margin-right: 60px;
+    margin-left: 67px;
   }
 
   @media (min-width: $desktop-width) {
     margin-right: 162px;
+    margin-left: 162px;
   }
 }
