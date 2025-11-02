@@ -35,11 +35,11 @@
   }
 
   &--login::after {
-    background-image: url("../../icons/user-icon.svg");
+    background-image: url("../../icons/stack.svg#user-icon");
   }
 
   &--cart::after {
-    background-image: url("../../icons/cart-icon.svg");
+    background-image: url("../../icons/stack.svg#cart-icon");
   }
 
   @media (min-width: $desktop-width) {

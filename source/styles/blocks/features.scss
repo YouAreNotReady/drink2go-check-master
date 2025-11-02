@@ -72,19 +72,19 @@
   background-repeat: no-repeat;
 
   &--speed {
-    background-image: url(../../icons/feature-speed.svg);
+    background-image: url(../../icons/stack.svg#feature-speed);
   }
 
   &--fit {
-    background-image: url(../../icons/feature-fit.svg);
+    background-image: url(../../icons/stack.svg#feature-fit);
   }
 
   &--energy {
-    background-image: url(../../icons/feature-energy.svg);
+    background-image: url(../../icons/stack.svg#feature-energy);
   }
 
   &--ecology {
-    background-image: url(../../icons/feature-ecology.svg);
+    background-image: url(../../icons/stack.svg#feature-ecology);
   }
 
   @media (min-width: $tablet-width) {
