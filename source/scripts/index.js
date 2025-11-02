@@ -1,5 +1,5 @@
 const sliderNode = document.getElementById('no-ui-slider');
-const valueNode = document.querySelector('.effect-level__value');
+// const valueNode = document.querySelector('');
 let currentSliderValue = 0;
 
 noUiSlider.create(sliderNode, {
@@ -11,7 +11,7 @@ noUiSlider.create(sliderNode, {
     }
 });
 
-sliderNode.noUiSlider.on('update', () => {
-  currentSliderValue = sliderNode.noUiSlider.get();
-  valueNode.value = currentSliderValue;
-});
+// sliderNode.noUiSlider.on('update', () => {
+//   currentSliderValue = sliderNode.noUiSlider.get();
+//   valueNode.value = currentSliderValue;
+// });

@@ -1,6 +1,6 @@
 .noUi-target {
   height: 4px;
-  width: 280px;
+  width: 100%;
   margin-top: 30px;
   margin-bottom: 34px;
 
@@ -38,8 +38,10 @@
 .no-ui-slider__inputs-wrapper {
   position: relative;
 
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  height: 40px;
 
   &::after {
     content: "";
@@ -55,10 +57,19 @@
 
     background-color: $basic-gray;
   }
+
+  @media (min-width: $tablet-width) {
+    gap: 48px;
+  }
+
+  @media (min-width: $desktop-width) {
+    gap: 50px;
+  }
 }
 
 .no-ui-slider__input {
-  width: 118px;
+  width: 100%;
+  height: 40px;
   padding: 8px 10px;
 
   border: 2px solid $lighter-primary;

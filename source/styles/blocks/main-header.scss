@@ -21,4 +21,12 @@
 
 .main-header__nav {
   margin-left: auto;
+
+  @media (min-width: $tablet-width) {
+    margin-right: 60px;
+  }
+
+  @media (min-width: $desktop-width) {
+    margin-right: 162px;
+  }
 }

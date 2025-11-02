@@ -4,7 +4,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_0_index_header_TEST-06_PP_0__0_desktop.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_0_index_header_TEST-06_PP_0__0_desktop.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_0_index_header_TEST-06_PP_0__0_desktop.png",
         "selector": "[data-test=\"header\"]",
         "fileName": "drink2gotest-06_0_index_header_TEST-06_PP_0__0_desktop.png",
         "label": "index header TEST-06. PP.",
@@ -22,7 +22,7 @@ report({
           },
           "rawMisMatchPercentage": 2.4809027777777777,
           "misMatchPercentage": "2.48",
-          "analysisTime": 58
+          "analysisTime": 48
         }
       },
       "status": "pass"
@@ -30,7 +30,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_0_index_header_TEST-06_PP_0__1_tablet.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_0_index_header_TEST-06_PP_0__1_tablet.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_0_index_header_TEST-06_PP_0__1_tablet.png",
         "selector": "[data-test=\"header\"]",
         "fileName": "drink2gotest-06_0_index_header_TEST-06_PP_0__1_tablet.png",
         "label": "index header TEST-06. PP.",
@@ -48,16 +48,16 @@ report({
           },
           "rawMisMatchPercentage": 3.6360677083333335,
           "misMatchPercentage": "3.64",
-          "analysisTime": 33
+          "analysisTime": 49
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_0_index_header_TEST-06_PP_0__1_tablet.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_0_index_header_TEST-06_PP_0__1_tablet.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_0_index_header_TEST-06_PP_0__2_mobile.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_0_index_header_TEST-06_PP_0__2_mobile.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_0_index_header_TEST-06_PP_0__2_mobile.png",
         "selector": "[data-test=\"header\"]",
         "fileName": "drink2gotest-06_0_index_header_TEST-06_PP_0__2_mobile.png",
         "label": "index header TEST-06. PP.",
@@ -75,7 +75,7 @@ report({
           },
           "rawMisMatchPercentage": 1.2864583333333335,
           "misMatchPercentage": "1.29",
-          "analysisTime": 24
+          "analysisTime": 59
         }
       },
       "status": "pass"
@@ -83,7 +83,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_1_index_hero_TEST-06_PP_0__0_desktop.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_1_index_hero_TEST-06_PP_0__0_desktop.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_1_index_hero_TEST-06_PP_0__0_desktop.png",
         "selector": "[data-test=\"hero\"]",
         "fileName": "drink2gotest-06_1_index_hero_TEST-06_PP_0__0_desktop.png",
         "label": "index hero TEST-06. PP.",
@@ -99,18 +99,18 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 6.460181294740118,
-          "misMatchPercentage": "6.46",
-          "analysisTime": 312
+          "rawMisMatchPercentage": 6.454053843759726,
+          "misMatchPercentage": "6.45",
+          "analysisTime": 514
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_1_index_hero_TEST-06_PP_0__0_desktop.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_1_index_hero_TEST-06_PP_0__0_desktop.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_1_index_hero_TEST-06_PP_0__1_tablet.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_1_index_hero_TEST-06_PP_0__1_tablet.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_1_index_hero_TEST-06_PP_0__1_tablet.png",
         "selector": "[data-test=\"hero\"]",
         "fileName": "drink2gotest-06_1_index_hero_TEST-06_PP_0__1_tablet.png",
         "label": "index hero TEST-06. PP.",
@@ -126,18 +126,18 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 10.793138586956522,
-          "misMatchPercentage": "10.79",
-          "analysisTime": 265
+          "rawMisMatchPercentage": 10.778356481481481,
+          "misMatchPercentage": "10.78",
+          "analysisTime": 442
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_1_index_hero_TEST-06_PP_0__1_tablet.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_1_index_hero_TEST-06_PP_0__1_tablet.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_1_index_hero_TEST-06_PP_0__2_mobile.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_1_index_hero_TEST-06_PP_0__2_mobile.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_1_index_hero_TEST-06_PP_0__2_mobile.png",
         "selector": "[data-test=\"hero\"]",
         "fileName": "drink2gotest-06_1_index_hero_TEST-06_PP_0__2_mobile.png",
         "label": "index hero TEST-06. PP.",
@@ -153,9 +153,9 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 1.9240663109756098,
-          "misMatchPercentage": "1.92",
-          "analysisTime": 87
+          "rawMisMatchPercentage": 1.90405868902439,
+          "misMatchPercentage": "1.90",
+          "analysisTime": 192
         }
       },
       "status": "pass"
@@ -163,7 +163,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_2_index_features_TEST-06_PP_0__0_desktop.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_2_index_features_TEST-06_PP_0__0_desktop.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_2_index_features_TEST-06_PP_0__0_desktop.png",
         "selector": "[data-test=\"features\"]",
         "fileName": "drink2gotest-06_2_index_features_TEST-06_PP_0__0_desktop.png",
         "label": "index features TEST-06. PP.",
@@ -179,18 +179,17 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 5.822553148816686,
-          "misMatchPercentage": "5.82",
-          "analysisTime": 180
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_2_index_features_TEST-06_PP_0__0_desktop.png"
+          "rawMisMatchPercentage": 2.7026925391095067,
+          "misMatchPercentage": "2.70",
+          "analysisTime": 441
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_2_index_features_TEST-06_PP_0__1_tablet.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_2_index_features_TEST-06_PP_0__1_tablet.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_2_index_features_TEST-06_PP_0__1_tablet.png",
         "selector": "[data-test=\"features\"]",
         "fileName": "drink2gotest-06_2_index_features_TEST-06_PP_0__1_tablet.png",
         "label": "index features TEST-06. PP.",
@@ -206,18 +205,18 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 12.98921130952381,
-          "misMatchPercentage": "12.99",
-          "analysisTime": 266
+          "rawMisMatchPercentage": 6.9004216269841265,
+          "misMatchPercentage": "6.90",
+          "analysisTime": 417
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_2_index_features_TEST-06_PP_0__1_tablet.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_2_index_features_TEST-06_PP_0__1_tablet.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_2_index_features_TEST-06_PP_0__2_mobile.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_2_index_features_TEST-06_PP_0__2_mobile.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_2_index_features_TEST-06_PP_0__2_mobile.png",
         "selector": "[data-test=\"features\"]",
         "fileName": "drink2gotest-06_2_index_features_TEST-06_PP_0__2_mobile.png",
         "label": "index features TEST-06. PP.",
@@ -233,18 +232,17 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 14.390243902439023,
-          "misMatchPercentage": "14.39",
-          "analysisTime": 268
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_2_index_features_TEST-06_PP_0__2_mobile.png"
+          "rawMisMatchPercentage": 2.241546563192905,
+          "misMatchPercentage": "2.24",
+          "analysisTime": 102
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__0_desktop.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__0_desktop.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__0_desktop.png",
         "selector": "[data-test=\"catalog\"]",
         "fileName": "drink2gotest-06_3_index_catalog_TEST-06_PP_0__0_desktop.png",
         "label": "index catalog TEST-06. PP.",
@@ -260,18 +258,18 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 6.466342464702271,
-          "misMatchPercentage": "6.47",
-          "analysisTime": 547
+          "rawMisMatchPercentage": 7.869427179251074,
+          "misMatchPercentage": "7.87",
+          "analysisTime": 492
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_3_index_catalog_TEST-06_PP_0__0_desktop.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_3_index_catalog_TEST-06_PP_0__0_desktop.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__1_tablet.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__1_tablet.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__1_tablet.png",
         "selector": "[data-test=\"catalog\"]",
         "fileName": "drink2gotest-06_3_index_catalog_TEST-06_PP_0__1_tablet.png",
         "label": "index catalog TEST-06. PP.",
@@ -287,18 +285,18 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 7.805888323421775,
-          "misMatchPercentage": "7.81",
-          "analysisTime": 471
+          "rawMisMatchPercentage": 9.467682601402867,
+          "misMatchPercentage": "9.47",
+          "analysisTime": 353
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_3_index_catalog_TEST-06_PP_0__1_tablet.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_3_index_catalog_TEST-06_PP_0__1_tablet.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__2_mobile.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__2_mobile.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_3_index_catalog_TEST-06_PP_0__2_mobile.png",
         "selector": "[data-test=\"catalog\"]",
         "fileName": "drink2gotest-06_3_index_catalog_TEST-06_PP_0__2_mobile.png",
         "label": "index catalog TEST-06. PP.",
@@ -314,18 +312,17 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 9.997589760638299,
-          "misMatchPercentage": "10.00",
-          "analysisTime": 471
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_3_index_catalog_TEST-06_PP_0__2_mobile.png"
+          "rawMisMatchPercentage": 0.802277260638298,
+          "misMatchPercentage": "0.80",
+          "analysisTime": 243
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_4_index_map_TEST-06_PP_0__0_desktop.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_4_index_map_TEST-06_PP_0__0_desktop.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_4_index_map_TEST-06_PP_0__0_desktop.png",
         "selector": "[data-test=\"map\"]",
         "fileName": "drink2gotest-06_4_index_map_TEST-06_PP_0__0_desktop.png",
         "label": "index map TEST-06. PP.",
@@ -341,18 +338,17 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 41.92361111111111,
-          "misMatchPercentage": "41.92",
-          "analysisTime": 395
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_4_index_map_TEST-06_PP_0__0_desktop.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 148
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_4_index_map_TEST-06_PP_0__1_tablet.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_4_index_map_TEST-06_PP_0__1_tablet.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_4_index_map_TEST-06_PP_0__1_tablet.png",
         "selector": "[data-test=\"map\"]",
         "fileName": "drink2gotest-06_4_index_map_TEST-06_PP_0__1_tablet.png",
         "label": "index map TEST-06. PP.",
@@ -368,18 +364,17 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 59.96310763888889,
-          "misMatchPercentage": "59.96",
-          "analysisTime": 633
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_4_index_map_TEST-06_PP_0__1_tablet.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 82
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_4_index_map_TEST-06_PP_0__2_mobile.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_4_index_map_TEST-06_PP_0__2_mobile.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_4_index_map_TEST-06_PP_0__2_mobile.png",
         "selector": "[data-test=\"map\"]",
         "fileName": "drink2gotest-06_4_index_map_TEST-06_PP_0__2_mobile.png",
         "label": "index map TEST-06. PP.",
@@ -395,18 +390,17 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 53.211309523809526,
-          "misMatchPercentage": "53.21",
-          "analysisTime": 229
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_4_index_map_TEST-06_PP_0__2_mobile.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 114
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_5_index_footer_TEST-06_PP_0__0_desktop.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_5_index_footer_TEST-06_PP_0__0_desktop.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_5_index_footer_TEST-06_PP_0__0_desktop.png",
         "selector": "[data-test=\"footer\"]",
         "fileName": "drink2gotest-06_5_index_footer_TEST-06_PP_0__0_desktop.png",
         "label": "index footer TEST-06. PP.",
@@ -422,9 +416,9 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 1.5990927796483354,
-          "misMatchPercentage": "1.60",
-          "analysisTime": 95
+          "rawMisMatchPercentage": 2.149270482603816,
+          "misMatchPercentage": "2.15",
+          "analysisTime": 154
         }
       },
       "status": "pass"
@@ -432,7 +426,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_5_index_footer_TEST-06_PP_0__1_tablet.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_5_index_footer_TEST-06_PP_0__1_tablet.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_5_index_footer_TEST-06_PP_0__1_tablet.png",
         "selector": "[data-test=\"footer\"]",
         "fileName": "drink2gotest-06_5_index_footer_TEST-06_PP_0__1_tablet.png",
         "label": "index footer TEST-06. PP.",
@@ -448,18 +442,18 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 3.0071756114130435,
-          "misMatchPercentage": "3.01",
-          "analysisTime": 72
+          "rawMisMatchPercentage": 4.426021852355073,
+          "misMatchPercentage": "4.43",
+          "analysisTime": 121
         },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_5_index_footer_TEST-06_PP_0__1_tablet.png"
+        "diffImage": "..\\bitmaps_test\\20251102-023217\\failed_diff_drink2gotest-06_5_index_footer_TEST-06_PP_0__1_tablet.png"
       },
       "status": "fail"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\test-06\\drink2gotest-06_5_index_footer_TEST-06_PP_0__2_mobile.png",
-        "test": "..\\bitmaps_test\\20251030-012443\\drink2gotest-06_5_index_footer_TEST-06_PP_0__2_mobile.png",
+        "test": "..\\bitmaps_test\\20251102-023217\\drink2gotest-06_5_index_footer_TEST-06_PP_0__2_mobile.png",
         "selector": "[data-test=\"footer\"]",
         "fileName": "drink2gotest-06_5_index_footer_TEST-06_PP_0__2_mobile.png",
         "label": "index footer TEST-06. PP.",
@@ -475,13 +469,12 @@ report({
             "width": 0,
             "height": 0
           },
-          "rawMisMatchPercentage": 3.4059798270893373,
-          "misMatchPercentage": "3.41",
-          "analysisTime": 53
-        },
-        "diffImage": "..\\bitmaps_test\\20251030-012443\\failed_diff_drink2gotest-06_5_index_footer_TEST-06_PP_0__2_mobile.png"
+          "rawMisMatchPercentage": 2.6720100864553316,
+          "misMatchPercentage": "2.67",
+          "analysisTime": 81
+        }
       },
-      "status": "fail"
+      "status": "pass"
     }
   ],
   "id": "drink2go test-06"

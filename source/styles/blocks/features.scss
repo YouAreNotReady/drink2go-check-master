@@ -4,6 +4,14 @@
   padding-top: 50px;
 
   text-align: center;
+
+  @media (min-width: $tablet-width) {
+    padding-top: 60px;
+  }
+
+  @media (min-width: $desktop-width) {
+    padding-top: 100px;
+  }
 }
 
 .features__main-title {
@@ -17,42 +25,47 @@
   line-height: 36px;
   text-align: center;
   color: $basic-black;
+
+  @media (min-width: $tablet-width) {
+    margin-bottom: 60px;
+
+    font-size: 42px;
+    line-height: 64px;
+  }
+
+  @media (min-width: $desktop-width) {
+    margin-bottom: 80px;
+  }
 }
 
 .features__list {
   display: flex;
+  gap: 32px;
   flex-direction: column;
 
   margin: 0;
   margin-bottom: 60px;
   padding: 0;
 
-  @media (min-widht: $tablet-width) {
+  @media (min-width: $tablet-width) {
+    gap: 50px 30px;
     flex-direction: row;
     flex-wrap: wrap;
+
+    margin-bottom: 100px;
+  }
+
+  @media (min-width: $desktop-width) {
+    gap: 30px;
+
+    margin-bottom: 120px;
   }
 }
 
 .features__item {
-  list-style-type: none;
-}
-
-.features__item + .features__item {
-  margin-top: 32px;
-}
-
-.features__title {
-  margin: 0;
-  margin-bottom: 4px;
   padding-top: 66px;
 
-  font-family: $primary-font;
-  font-style: normal;
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 32px;
-  text-align: center;
-  color: $basic-black;
+  list-style-type: none;
 
   background-size: 52px 56px;
   background-position: top center;
@@ -73,6 +86,45 @@
   &--ecology {
     background-image: url(../../icons/feature-ecology.svg);
   }
+
+  @media (min-width: $tablet-width) {
+    width: 339px;
+    padding: 0;
+    padding-left: 72px;
+
+    background-position: top left;
+  }
+
+  @media (min-width: $desktop-width) {
+    width: 317px;
+    padding: 0;
+    padding-top: 76px;
+
+    background-position: top center;
+  }
+}
+
+.features__title {
+  margin: 0;
+  margin-bottom: 4px;
+
+  font-family: $primary-font;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 32px;
+  text-align: center;
+  color: $basic-black;
+
+  @media (min-width: $tablet-width) {
+    font-size: 24px;
+    line-height: 36px;
+    text-align: left;
+  }
+
+  @media (min-width: $desktop-width) {
+    text-align: center;
+  }
 }
 
 .features__description {
@@ -85,4 +137,14 @@
   line-height: 20px;
   text-align: center;
   color: $basic-black;
+
+  @media (min-width: $tablet-width) {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+  }
+
+  @media (min-width: $desktop-width) {
+    text-align: center;
+  }
 }

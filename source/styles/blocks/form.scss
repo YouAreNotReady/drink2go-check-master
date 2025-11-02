@@ -1,4 +1,11 @@
-.form {}
+.form {
+  @media (min-width: $tablet-width) {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 30px;
+    row-gap: 40px;
+  }
+}
 
 .form__group {
   margin: 0;
@@ -6,6 +13,10 @@
   padding: 0;
 
   border: none;
+
+  @media (min-width: $tablet-width) and (max-width: $desktop-width){
+    margin-bottom: 0;
+  }
 }
 
 .form__group-title {
@@ -160,7 +171,15 @@
   flex-direction: column;
   gap: 20px;
 
-  margin-bottom: 44px;
+  margin-bottom: 40px;
+
+  @media (min-width: $tablet-width) {
+    flex-direction: row;
+    justify-content: center;
+    grid-column: 1/-1;
+
+    margin-bottom: 44px;
+  }
 }
 
 .form__button {

@@ -38,6 +38,16 @@
   &--cart::after {
     background-image: url("../../icons/cart-icon.svg");
   }
+
+  @media (min-width: $desktop-width) {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    text-transform: uppercase;
+    color: $basic-black;
+  }
 }
 
 .user-nav__item a {
@@ -45,6 +55,10 @@
   min-width: 60px;
   min-height: 60px;
   padding: 22px;
+
+  @media (min-width: $tablet-width) {
+    min-height: 80px;
+  }
 }
 
 .user-nav__toggle {

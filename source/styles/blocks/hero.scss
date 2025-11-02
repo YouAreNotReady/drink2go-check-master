@@ -1,5 +1,9 @@
 .hero {
   background-color: $bg-flat-white;
+
+  @media (min-width: $tablet-width) and (max-width: $desktop-width ) {
+    background: linear-gradient($bg-flat-white 640px, transparent 640px);
+  }
 }
 
 .hero__list {
@@ -20,6 +24,10 @@
 
 .hero__badge {
   margin-bottom: 4px;
+
+  @media (min-width: $tablet-width) and (max-width: $desktop-width) {
+    margin-top: 60px;
+  }
 }
 
 .hero__title {
@@ -33,6 +41,15 @@
   line-height: 48px;
   text-align: center;
   color: $basic-black;
+
+  @media (min-width: $tablet-width) {
+    margin-bottom: 16px;
+
+    font-size: 56px;
+    line-height: 80px;
+
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  }
 }
 
 .hero__description {
@@ -46,6 +63,19 @@
   line-height: 20px;
   text-align: center;
   color: $basic-black;
+
+  @media (min-width: $tablet-width) {
+    width: 608px;
+
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+  @media (min-width: $desktop-width) {
+    margin-bottom: 40px;
+
+    text-align: left;
+  }
 }
 
 .hero__buy-wrapper {
@@ -55,6 +85,10 @@
   width: 230px;
   min-height: 40px;
   margin-bottom: 60px;
+
+  @media (min-width: $tablet-width) {
+    margin-bottom: 20px;
+  }
 }
 
 .hero__old-price {

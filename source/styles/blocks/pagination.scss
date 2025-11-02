@@ -5,8 +5,17 @@
   min-height: 40px;
   max-height: 40px;
   margin: 0;
-  margin-bottom: 44px;
+  padding-bottom: 44px;
   padding: 0;
+
+  @media (min-width: $tablet-width) {
+    justify-content: flex-end;
+    padding-bottom: 90px;
+  }
+
+  @media (min-width: $desktop-width) {
+    padding-bottom: 120px;
+  }
 }
 
 .pagination__item {
