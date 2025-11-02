@@ -5,6 +5,14 @@
     column-gap: 30px;
     row-gap: 40px;
   }
+
+  @media (min-width: $desktop-width) {
+    grid-template-columns: 318px;
+    row-gap: 30px;
+    grid-row: 1 / -1;
+    min-height: 714px;
+    height: fit-content;
+  }
 }
 
 .form__group {
@@ -14,7 +22,7 @@
 
   border: none;
 
-  @media (min-width: $tablet-width) and (max-width: $desktop-width){
+  @media (min-width: $tablet-width) {
     margin-bottom: 0;
   }
 }
@@ -180,6 +188,11 @@
 
     margin-bottom: 44px;
   }
+
+  @media (min-width: $desktop-width) {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
 }
 
 .form__button {
@@ -195,5 +208,9 @@
 
   &--reset {
     @include secondary-button;
+  }
+
+  @media (min-width: $desktop-width) {
+    width: 100%;
   }
 }

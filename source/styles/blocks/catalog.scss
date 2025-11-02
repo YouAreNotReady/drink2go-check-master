@@ -40,6 +40,16 @@
   }
 }
 
+@media (min-width: $desktop-width) {
+  .catalog__grid-wrapper {
+    display: grid;
+    grid-template-columns: 318px 1fr;
+    grid-template-rows: 32px 1fr;
+    column-gap: 30px;
+    row-gap: 26px;
+  }
+}
+
 .catalog__sorting-wrapper {
   display: flex;
   gap: 8px;
@@ -49,6 +59,11 @@
   @media (min-width: $tablet-width) {
     justify-content: flex-end;
     margin-bottom: 26px;
+  }
+
+  @media (min-width: $desktop-width) {
+    grid-column: 2/-1;
+    margin-bottom: 0;
   }
 }
 
@@ -99,6 +114,9 @@
   }
 
   @media (min-width: $desktop-width) {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-column: 2 / -1;
+
     margin-bottom: 60px;
   }
 }
