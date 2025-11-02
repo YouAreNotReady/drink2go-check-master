@@ -1,11 +1,29 @@
 .slider {
   position: relative;
+
+  overflow: hidden;
+
+  max-width: 320px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 0 auto;
+
+  @media (min-width: $tablet-width) {
+    min-width: 768px;
+
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+
+  @media (min-width: $desktop-width) {
+    min-width: 1440px;
+  }
 }
 
 .slider__button {
   position: absolute;
   top: 0;
-  left: -20px;
+  left: 0;
 
   height: 100%;
   width: 20px;
@@ -32,13 +50,59 @@
     height: 640px;
     width: 80px;
   }
+
+  @media (min-width: $desktop-width) {
+    height: 100%;
+  }
 }
 
 .slider__button--forward {
   left:auto;
-  right: -20px;
+  right: 0;
 
   &::after {
     transform: rotate(180deg);
+  }
+}
+
+.slider__pagination {
+  display: none;
+
+  @media (min-width: $desktop-width) {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 60px;
+
+    display: flex;
+    gap: 8px;
+  }
+}
+
+.slider__pagination-button {
+  position: relative;
+
+  width: 62px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: $basic-white;
+    transition: background 0.3s;
+  }
+
+  &--is-selected::before {
+    background: $basic-primary;
   }
 }

@@ -23,6 +23,8 @@
         </picture>
       </a>
 
+      <p class="main-header__logo-text">Интернет-магазин кофейных напитков</p>
+
       <nav class="main-header__nav cite-navigation">
         <ul class="cite-navigation__list">
           <li class="cite-navigation__item">
@@ -42,29 +44,30 @@
 
       <ul class="main-header__user-nav user-nav">
         <li class="user-nav__item user-nav__item--login">
-          <a href="#">Войти</a>
+          <a class="user-nav__link" href="#">Войти</a>
         </li>
         <li class="user-nav__item user-nav__item--cart">
-          <a href="#">Корзина</a>
+          <a class="user-nav__link" href="#">Корзина</a>
         </li>
-        <button class="user-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+        <button class="user-nav__toggle js-toggle-button" type="button"><span class="visually-hidden">Открыть меню</span></button>
       </ul>
     </header>
     <main class="main-container">
       <h1 class="visually-hidden">Интернет-магазин кофейных напитков</h1>
       <section class="hero" data-test="hero">
-        <div class="page__container">
           <h2 class="visually-hidden">Новинки</h2>
           <div class="slider">
             <ul class="hero__list">
               <li class="hero__item">
-                <span class="badge hero__badge">Новинка!</span>
-                <h3 class="hero__title">Декаф Флэт Уайт</h3>
-                <p class="hero__description">Свежесваренный кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком — то, что нужно для расслабления после тяжёлого рабочего дня</p>
-                <div class="hero__buy-wrapper">
-                  <span class="hero__old-price">295₽</span>
-                  <span class="hero__new-price">225₽</span>
-                  <button class="hero__buy-button" type="button">Заказать</button>
+                <div class="hero__product-info">
+                  <span class="badge hero__badge">Новинка!</span>
+                  <h3 class="hero__title">Декаф Флэт Уайт</h3>
+                  <p class="hero__description">Свежесваренный кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком — то, что нужно для&nbsp;расслабления после тяжёлого рабочего дня</p>
+                  <div class="hero__buy-wrapper">
+                    <span class="hero__old-price">295₽</span>
+                    <span class="hero__new-price">225₽</span>
+                    <button class="hero__buy-button" type="button">Заказать</button>
+                  </div>
                 </div>
 
                 <div class="hero__product-image-wrapper">
@@ -79,14 +82,16 @@
                 </div>
               </li>
 
-              <!-- <li class="hero__item">
-                <span class="badge hero__badge">Новинка!</span>
-                <h3 class="hero__title">Лавандовый Латте</h3>
-                <p class="hero__description">Невероятное сочетание перуанской высокогорной арабики с молоком ламы и лавандовым сиропом унесёт вас прямо на вершину Радужных гор</p>
-                <div class="hero__buy-wrapper">
-                  <span class="hero__old-price">285₽</span>
-                  <span class="hero__new-price">265₽</span>
-                  <button class="hero__buy-button" type="button">Заказать</button>
+              <li class="hero__item">
+                <div class="hero__product-info">
+                  <span class="badge hero__badge">Новинка!</span>
+                  <h3 class="hero__title">Лавандовый Латте</h3>
+                  <p class="hero__description">Невероятное сочетание перуанской высокогорной арабики с молоком ламы и лавандовым сиропом унесёт вас прямо на вершину Радужных гор</p>
+                  <div class="hero__buy-wrapper">
+                    <span class="hero__old-price">285₽</span>
+                    <span class="hero__new-price">265₽</span>
+                    <button class="hero__buy-button" type="button">Заказать</button>
+                  </div>
                 </div>
 
                 <div class="hero__product-image-wrapper">
@@ -99,16 +104,18 @@
                     <img class="hero__product-image" width="280" height="280" src="images/lavender-mobile@1x.png" srcset="images/lavender-mobile@2x.png 2x" alt="Изображение товара.">
                   </picture>
                 </div>
-              </li> -->
+              </li>
 
-              <!-- <li class="hero__item">
-                <span class="badge hero__badge">Новинка!</span>
-                <h3 class="hero__title">Тройной Эспрессо</h3>
-                <p class="hero__description">Мощнее укола адреналина, чернее самой тёмной ночи, этот тройной эспрессо из Колумбии покажет вам, что такое настоящая бодрость</p>
-                <div class="hero__buy-wrapper">
-                  <span class="hero__old-price">395₽</span>
-                  <span class="hero__new-price">375₽</span>
-                  <button class="hero__buy-button" type="button">Заказать</button>
+              <li class="hero__item">
+                <div class="hero__product-info">
+                  <span class="badge hero__badge">Новинка!</span>
+                  <h3 class="hero__title">Тройной Эспрессо</h3>
+                  <p class="hero__description">Мощнее укола адреналина, чернее самой тёмной ночи, этот тройной эспрессо из Колумбии покажет вам, что такое настоящая бодрость</p>
+                  <div class="hero__buy-wrapper">
+                    <span class="hero__old-price">395₽</span>
+                    <span class="hero__new-price">375₽</span>
+                    <button class="hero__buy-button" type="button">Заказать</button>
+                  </div>
                 </div>
 
                 <div class="hero__product-image-wrapper">
@@ -121,12 +128,17 @@
                     <img class="hero__product-image" width="280" height="280" src="images/espresso-mobile@1x.png" srcset="images/espresso-mobile@2x.png 2x" alt="Изображение товара.">
                   </picture>
                 </div>
-              </li> -->
+              </li>
             </ul>
             <button class="slider-button-prev slider__button" type="button"><span class="visually-hidden">Предыдущий слайд</span></button>
             <button class="slider-button-next slider__button slider__button--forward" type="button"><span class="visually-hidden">Следующий слайд</span></button>
+
+            <div class="slider-pagination slider__pagination">
+              <button class="slider__pagination-button slider__pagination-button--is-selected" type="button"><span class="visually-hidden">1 слайд</span></button>
+              <button class="slider__pagination-button" type="button"><span class="visually-hidden">2 слайд</span></button>
+              <button class="slider__pagination-button" type="button"><span class="visually-hidden">3 слайд</span></button>
+            </div>
           </div>
-        </div>
       </section>
 
       <section class="features" data-test="features">

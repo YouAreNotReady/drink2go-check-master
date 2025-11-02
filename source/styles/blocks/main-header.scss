@@ -7,8 +7,6 @@
   @include mobile-tablet-width-padding;
 
   background-color: $basic-white;
-  color: #ffffff;
-
 
   @media (min-width: $tablet-width) {
     min-height: 80px;
@@ -16,6 +14,24 @@
 
   @media (min-width: $desktop-width) {
     @include desktop-width-padding;
+  }
+}
+
+.main-header__logo-text {
+  display: none;
+
+  @media (min-width: $desktop-width) {
+    display: block;
+    width: 126px;
+    margin: 0;
+    margin-left: 20px;
+
+    font-family: $primary-font;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: $basic-black;
   }
 }
 
