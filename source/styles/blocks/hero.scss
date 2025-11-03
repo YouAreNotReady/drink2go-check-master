@@ -24,21 +24,35 @@
 }
 
 .hero__item {
-  display: flex;
+  display: none;
   align-items: center;
   flex-direction: column;
   flex-shrink: 0;
   width: 100%;
+  min-height: 656px;
 
   list-style-type: none;
 
+  &--is-shown {
+    display: flex;
+  }
+
+  @media (min-width: $tablet-width) {
+    min-height: 828px;
+  }
+
   @media (min-width: $desktop-width) {
-    display: grid;
+    display: none;
     grid-template-columns: 600px 625px;
     column-gap: 30px;
+    min-height: 714px;
     padding-top: 30px;
     padding-bottom: 84px;
     padding-left: 25px;
+
+    &--is-shown {
+      display: grid;
+    }
   }
 }
 

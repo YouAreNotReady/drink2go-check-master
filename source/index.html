@@ -27,7 +27,7 @@
         <p class="main-header__logo-text">Интернет-магазин кофейных напитков</p>
       </div>
 
-      <nav class="main-header__nav cite-navigation">
+      <nav class="main-header__nav cite-navigation cite-navigation--is-hidden">
         <ul class="cite-navigation__list">
           <li class="cite-navigation__item">
             <a class="cite-navigation__link cite-navigation__link--current" href="#">Главная</a>
@@ -60,7 +60,7 @@
           <h2 class="visually-hidden">Новинки</h2>
           <div class="slider">
             <ul class="hero__list">
-              <li class="hero__item">
+              <li class="hero__item hero__item--is-shown">
                 <div class="hero__product-info">
                   <span class="badge hero__badge">Новинка!</span>
                   <h3 class="hero__title">Декаф Флэт Уайт</h3>
@@ -176,10 +176,14 @@
             <form class="catalog__form form" action="https://echo.htmlacademy.ru" method="get">
               <fieldset class="form__group">
                 <legend class="form__group-title form__group-title--price">Цена</legend>
-                <div class="no-ui-slider" id="no-ui-slider"></div>
-                <div class="no-ui-slider__inputs-wrapper">
-                  <input class="no-ui-slider__input" type="number" placeholder="0" min="0" max="1000" name="min-cost">
-                  <input class="no-ui-slider__input" type="number" value="900" min="0" max="1000" name="max-cost">
+                <div class="no-ui-slider">
+                  <div id="no-ui-slider"></div>
+                  <div class="no-ui-slider__inputs-wrapper">
+                    <label class="visually-hidden" for="min-cost">Минимальная стоимость</label>
+                    <input class="no-ui-slider__input no-ui-slider__input--min" id="min-cost" type="number" placeholder="0" min="0" max="1000" step="1" name="min-cost">
+                    <label class="visually-hidden" for="max-cost">Максимальная стоимость</label>
+                    <input class="no-ui-slider__input no-ui-slider__input--max" id="max-cost" type="number" value="900" min="0" max="1000" step="1" name="max-cost">
+                  </div>
                 </div>
               </fieldset>
 
@@ -277,7 +281,7 @@
                 <select class="catalog__select" name="sorting">
                   <option value="default">по умолчанию</option>
                   <option value="price">по цене</option>
-                  <option value="rating">по популярности</option>
+                  <option value="rating">по оценкам</option>
                 </select>
               </div>
             </div>

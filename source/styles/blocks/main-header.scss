@@ -97,6 +97,10 @@
   background-position: center;
   cursor: pointer;
 
+  &--is-opened {
+    background-image: url("../../icons/stack.svg#icon-close");
+  }
+
   @media (min-width: $tablet-width) {
     display: none;
   }

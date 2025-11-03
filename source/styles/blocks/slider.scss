@@ -108,19 +108,24 @@
 
     background: $basic-white;
     transition: background 0.3s;
+
+    pointer-events: none;
   }
 
   &--is-selected::before {
     background: $basic-primary;
   }
 
-  &:hover::before,
-  &:focus::before {
+  &:hover::before {
     background: rgba(120, 89, 207, 0.25);
   }
 
   &:focus-visible {
     outline: none;
+  }
+
+  &:focus-visible::before {
+    background: rgba(120, 89, 207, 0.25);
   }
 
   &:active::before {
