@@ -167,6 +167,12 @@
     padding: 30px;
     padding-top: 50px;
   }
+
+  @media (min-width: $desktop-width) {
+    &:hover {
+      filter: drop-shadow(0 4px 4 rgba(0, 0, 0, 0.25));
+    }
+  }
 }
 
 .catalog__product-image {
