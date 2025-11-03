@@ -51,8 +51,8 @@
         <li class="user-nav__item user-nav__item--cart">
           <a class="user-nav__link" href="#">Корзина</a>
         </li>
-        <button class="user-nav__toggle js-toggle-button" type="button"><span class="visually-hidden">Открыть меню</span></button>
       </ul>
+      <button class="user-nav__toggle js-toggle-button" type="button"><span class="visually-hidden">Открыть меню</span></button>
     </header>
     <main class="main-container">
       <h1 class="visually-hidden">Интернет-магазин кофейных напитков</h1>
@@ -178,8 +178,8 @@
                 <legend class="form__group-title form__group-title--price">Цена</legend>
                 <div class="no-ui-slider" id="no-ui-slider"></div>
                 <div class="no-ui-slider__inputs-wrapper">
-                  <input class="no-ui-slider__input" type="number" placeholder="0" min="0" max="1000"">
-                  <input class="no-ui-slider__input" type="number" value="900" min="0" max="1000">
+                  <input class="no-ui-slider__input" type="number" placeholder="0" min="0" max="1000" name="min-cost">
+                  <input class="no-ui-slider__input" type="number" value="900" min="0" max="1000" name="max-cost">
                 </div>
               </fieldset>
 
@@ -384,6 +384,7 @@
       </section>
 
       <section class="map" data-test="map">
+        <h2 class="visually-hidden">Наше месторасположение</h2>
         <picture>
           <source width="1440" height="540" type="image/webp" media="(min-width: 1440px)" srcset="images/location-desktop@1x.webp 1x, images/location-desktop@2x.webp 2x">
           <source width="768" height="480" type="image/webp" media="(min-width: 768px)" srcset="images/location-tablet@1x.webp 1x, images/location-tablet@2x.webp 2x">
@@ -467,9 +468,9 @@
               </address>
           </section>
 
-          <section class="main-footer__section main-footer__section--developer">
+          <div class="main-footer__section main-footer__section--developer">
             <a class="main-footer__developer" href="https://htmlacademy.ru/intensive/adaptive">Разработано в HTML Academy</a>
-          </section>
+          </div>
         </div>
       </div>
     </footer>

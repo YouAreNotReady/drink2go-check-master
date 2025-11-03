@@ -1,6 +1,4 @@
 .user-nav {
-  position: relative;
-
   display: flex;
   flex-wrap: wrap;
 
@@ -106,7 +104,7 @@
 .user-nav__toggle {
   position: absolute;
   top: 50%;
-  right: -20px;
+  right: 0;
   transform: translateY(-50%);
 
   display: block;
