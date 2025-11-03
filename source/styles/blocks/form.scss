@@ -1,9 +1,8 @@
 .form {
   @media (min-width: $tablet-width) {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    column-gap: 30px;
-    row-gap: 40px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px;
   }
 
   @media (min-width: $desktop-width) {
@@ -108,6 +107,25 @@
   }
 }
 
+.form__input:has(.form__control-input:disabled) {
+  cursor: default;
+}
+
+.form__input--radio:hover:not(:has(.form__control-input:disabled)) .form__control-mark,
+.form__input--radio:focus:not(:has(.form__control-input:disabled)) .form__control-mark {
+  border-color: $lighter-primary;
+
+  &::before {
+    background-color: rgba(120, 89, 207, 0.25);
+
+    opacity: 1;
+  }
+}
+
+.form__input--radio:focus-visible {
+  outline: none;
+}
+
 .form__input--toggle .form__control-mark {
   width: 42px;
   height: 24px;
@@ -131,6 +149,16 @@
   background-color: $basic-white;
 
   border-radius: 50%;
+}
+
+.form__input--toggle:hover:not(:has(.form__control-input:disabled)) .form__control-mark,
+.form__input--toggle:focus:not(:has(.form__control-input:disabled)) .form__control-mark {
+  background-color: rgba(120, 89, 207, 0.25);
+  box-shadow: inset 0 0 0 2px $lighter-primary;
+}
+
+.form__input--toggle:focus-visible {
+  outline: none;
 }
 
 .form__control-input[type="radio"]:checked + .form__control-mark {
@@ -159,6 +187,14 @@
 
 .form__input--toggle .form__control-input:disabled + .form__control-mark::before {
   background-color: $lightest-gray;
+}
+
+.form__control-input[type="checkbox"]:checked.form__control-input:disabled + .form__control-mark {
+  background-color: $light-gray;
+}
+
+.form__control-input[type="checkbox"]:checked.form__control-input:disabled + .form__control-mark::before {
+  background-color: $basic-gray;
 }
 
 .form__control-input:disabled ~ .form__input-name {

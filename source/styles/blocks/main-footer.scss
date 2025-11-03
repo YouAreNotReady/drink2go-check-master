@@ -124,6 +124,8 @@
   min-width: 40px;
   min-height: 40px;
 
+  border-radius: 4px;
+
   &::before {
     content: "";
 
@@ -139,13 +141,22 @@
     transition: background-color 0.3s;
   }
 
+  &:hover,
+  &:focus {
+    background-color: $basic-secondary;
+  }
+
   &:hover::before,
   &:focus::before {
     background-color: $basic-primary;
   }
 
-  &:active::before {
-    background-color: $basic-primary;
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:active {
+    background-color: rgba(120, 89, 207, 0.25);
   }
 }
 
@@ -163,7 +174,7 @@
   }
 }
 
-.main-footer__socials-link--ok{
+.main-footer__socials-link--ok {
   &::before {
     mask-image: url("../../icons/stack.svg#logo-ok");
     mask-size: 20px 20px;
@@ -225,6 +236,19 @@
   text-transform: uppercase;
   color: $basic-black;
   text-decoration: none;
+
+  &:focus,
+  &:hover {
+    color: $lighter-primary;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:active {
+    color: $darker-primary;
+  }
 }
 
 .main-footer__contact {
@@ -267,7 +291,8 @@
 }
 
 .main-footer__developer {
-  display: block;
+  display: flex;
+  justify-content: space-between;
   width: 206px;
   margin: 0 auto;
   margin-bottom: 30px;
@@ -281,14 +306,44 @@
   color: $basic-gray;
   text-decoration: none;
 
-  background-image: url("../../icons/stack.svg#htmlacademy-logo");
-  background-position: right;
-  background-size: 12px 16px;
-  background-repeat: no-repeat;
+  transition: color 0.3s ease-in-out;
 
   @media (min-width: $tablet-width) {
     margin-bottom: 40px;
   }
+
+  &::after {
+    content: "";
+    display: block;
+    flex-shrink: 0;
+    width: 12px;
+    height: 16px;
+
+    background-color: $basic-gray;
+    transition: background-color 0.3s ease-in-out;
+    mask-image: url("../../icons/stack.svg#htmlacademy-logo");
+    mask-size: 12px 16px;
+  }
+
+  &:hover,
+  &:focus {
+    color: $basic-primary;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:hover::after,
+  &:focus::after {
+    background-color: $basic-primary;
+  }
+
+  &:active {
+    color: $darker-primary;
+  }
+
+  &:active::after {
+    background-color: $darker-primary;
+  }
 }
-
-

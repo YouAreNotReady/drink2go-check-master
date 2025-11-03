@@ -39,16 +39,49 @@
   color: $basic-primary;
   text-decoration: none;
 
+  border-radius: 4px;
+
   &--current {
     font-weight: 600;
     color: $basic-black;
+
+    cursor: default;
   }
 }
 
 .pagination__link:not(.pagination__link--current) {
   background-color: $basic-white;
+
+  &:hover,
+  &:focus {
+    background-color: $lighter-primary;
+
+    color: $basic-white;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:active {
+    background-color: $darker-primary;
+  }
 }
 
+.pagination__link--disabled:not(.pagination__link--current) {
+  background-color: $light-gray;
+  color: $basic-white;
+  cursor: default;
+
+  &:hover,
+  &:focus {
+    background-color: $light-gray;
+  }
+
+  &:active {
+    background-color: $light-gray;
+  }
+}
 
 @media (max-width: $mobile-width-only) {
   .pagination__item:first-child .pagination__link,
@@ -65,7 +98,7 @@
 
       background-image: url("../../icons/stack.svg#tick");
       background-position: center;
-      background-repeat: no-repeat
+      background-repeat: no-repeat;
     }
   }
 

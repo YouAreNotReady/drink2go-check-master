@@ -15,15 +15,17 @@
   </head>
   <body class="page__body">
     <header class="main-header" data-test="header">
-      <a class="main-header__logo" href="#">
-        <picture>
-          <source width="170" height="36" type="image/svg+xml" media="(min-width: 1440px)" srcset="images/logo-full.svg">
-          <source width="82" height="36" type="image/svg+xml" media="(min-width: 768px)" srcset="images/logo.svg">
-          <img class="main-header__logo-image" width="32" height="36" src="images/logo-mimimal.svg" alt="Логотип Drink2Go.">
-        </picture>
-      </a>
+      <div class="main-header__logo-wrapper">
+        <a class="main-header__logo" href="#">
+          <picture>
+            <source width="170" height="36" type="image/svg+xml" media="(min-width: 1440px)" srcset="images/logo-full.svg">
+            <source width="82" height="36" type="image/svg+xml" media="(min-width: 768px)" srcset="images/logo.svg">
+            <img class="main-header__logo-image" width="32" height="36" src="images/logo-mimimal.svg" alt="Логотип Drink2Go.">
+          </picture>
+        </a>
 
-      <p class="main-header__logo-text">Интернет-магазин кофейных напитков</p>
+        <p class="main-header__logo-text">Интернет-магазин кофейных напитков</p>
+      </div>
 
       <nav class="main-header__nav cite-navigation">
         <ul class="cite-navigation__list">
@@ -66,7 +68,7 @@
                   <div class="hero__buy-wrapper">
                     <span class="hero__old-price">295₽</span>
                     <span class="hero__new-price">225₽</span>
-                    <button class="hero__buy-button" type="button">Заказать</button>
+                    <button class="hero__buy-button" type="button" tabindex="-1">Заказать</button>
                   </div>
                 </div>
 
@@ -90,7 +92,7 @@
                   <div class="hero__buy-wrapper">
                     <span class="hero__old-price">285₽</span>
                     <span class="hero__new-price">265₽</span>
-                    <button class="hero__buy-button" type="button">Заказать</button>
+                    <button class="hero__buy-button" type="button" tabindex="-1">Заказать</button>
                   </div>
                 </div>
 
@@ -114,7 +116,7 @@
                   <div class="hero__buy-wrapper">
                     <span class="hero__old-price">395₽</span>
                     <span class="hero__new-price">375₽</span>
-                    <button class="hero__buy-button" type="button">Заказать</button>
+                    <button class="hero__buy-button" type="button" tabindex="-1">Заказать</button>
                   </div>
                 </div>
 
@@ -185,7 +187,7 @@
                 <legend class="form__group-title">Наличие молока</legend>
                 <ul class="form__list">
                   <li class="form__item">
-                    <label class="form__input form__input--radio">
+                    <label class="form__input form__input--radio" tabindex="0">
                       <input class="visually-hidden form__control-input" type="radio" name="milk-type" value="no-matter" checked>
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Неважно</span>
@@ -193,7 +195,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--radio">
+                    <label class="form__input form__input--radio" tabindex="0">
                       <input class="visually-hidden form__control-input" type="radio" name="milk-type" value="animal">
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Только животное</span>
@@ -201,7 +203,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--radio">
+                    <label class="form__input form__input--radio" tabindex="0">
                       <input class="visually-hidden form__control-input" type="radio" name="milk-type" value="vegetable">
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Только растительное</span>
@@ -209,7 +211,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--radio">
+                    <label class="form__input form__input--radio" tabindex="0">
                       <input class="visually-hidden form__control-input" type="radio" name="milk-type" value="no-milk" disabled>
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Без молока</span>
@@ -222,7 +224,7 @@
                 <legend class="form__group-title">Страна произрастания</legend>
                 <ul class="form__list">
                   <li class="form__item">
-                    <label class="form__input form__input--toggle">
+                    <label class="form__input form__input--toggle" tabindex="0">
                       <input class="visually-hidden form__control-input" type="checkbox" name="brazil" checked>
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Бразилия</span>
@@ -230,7 +232,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--toggle">
+                    <label class="form__input form__input--toggle" tabindex="0">
                       <input class="visually-hidden form__control-input" type="checkbox" name="efiopia">
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Эфиопия</span>
@@ -238,7 +240,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--toggle">
+                    <label class="form__input form__input--toggle" tabindex="0">
                       <input class="visually-hidden form__control-input" type="checkbox" name="columbia">
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Колумбия</span>
@@ -246,7 +248,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--toggle">
+                    <label class="form__input form__input--toggle" tabindex="0">
                       <input class="visually-hidden form__control-input" type="checkbox" name="costa-rica">
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Коста-Рика</span>
@@ -254,7 +256,7 @@
                   </li>
 
                   <li class="form__item">
-                    <label class="form__input form__input--toggle">
+                    <label class="form__input form__input--toggle" tabindex="0">
                       <input class="visually-hidden form__control-input" type="checkbox" name="peru" disabled>
                       <span class="form__control-mark"></span>
                       <span class="form__input-name">Перу</span>
@@ -269,14 +271,16 @@
               </div>
             </form>
 
-            <label class="catalog__sorting-wrapper">
+            <div class="catalog__sorting-wrapper">
               <span class="catalog__label">Сортировка:</span>
-              <select class="catalog__select" name="sorting">
-                <option value="default">по умолчанию</option>
-                <option value="price">по цене</option>
-                <option value="rating">по популярности</option>
-              </select>
-            </label>
+              <div class="catalog__select-wrapper">
+                <select class="catalog__select" name="sorting">
+                  <option value="default">по умолчанию</option>
+                  <option value="price">по цене</option>
+                  <option value="rating">по популярности</option>
+                </select>
+              </div>
+            </div>
 
             <ul class="catalog__list">
               <li class="catalog__item">

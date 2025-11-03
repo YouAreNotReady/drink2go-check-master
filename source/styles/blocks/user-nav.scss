@@ -35,15 +35,21 @@
     width: 16px;
     height: 16px;
 
+    mask-position: center;
+    mask-repeat: no-repeat;
+
+    background-color: $basic-black;
+
+    transition: background-color 0.3s;
     pointer-events: none;
   }
 
   &--login::after {
-    background-image: url("../../icons/stack.svg#user-icon");
+    mask-image: url("../../icons/stack.svg#user-icon");
   }
 
   &--cart::after {
-    background-image: url("../../icons/stack.svg#cart-icon");
+    mask-image: url("../../icons/stack.svg#cart-icon");
   }
 
   @media (min-width: $desktop-width) {
@@ -53,12 +59,18 @@
   }
 }
 
+.user-nav__item:hover::after {
+  background-color: $basic-primary;
+}
+
 .user-nav__link {
   font-size: 0;
   display: block;
   min-width: 60px;
   min-height: 60px;
   padding: 22px;
+
+  transition: color 0.3s;
 
   @media (min-width: $tablet-width) {
     min-height: 80px;
@@ -67,7 +79,7 @@
   @media (min-width: $desktop-width) {
     padding: 32px 20px 32px 44px;
 
-    font-family: 'Montserrat';
+    font-family: $primary-font;
     font-style: normal;
     font-weight: 500;
     font-size: 12px;
@@ -75,6 +87,19 @@
     text-transform: uppercase;
     color: $basic-black;
     text-decoration: none;
+  }
+
+  &:hover,
+  &:focus {
+    color: $basic-primary;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:active {
+    background-color: $basic-secondary;
   }
 }
 

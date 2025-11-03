@@ -55,7 +55,7 @@
   }
 
   @media (min-width: $desktop-width) {
-    grid-template-columns: repeat(auto-fit, minmax(317px, 1fr));;
+    grid-template-columns: repeat(auto-fit, minmax(317px, 1fr));
     gap: 30px;
 
     margin-bottom: 120px;
@@ -72,19 +72,19 @@
   background-repeat: no-repeat;
 
   &--speed {
-    background-image: url(../../icons/stack.svg#feature-speed);
+    background-image: url("../../icons/stack.svg#feature-speed");
   }
 
   &--fit {
-    background-image: url(../../icons/stack.svg#feature-fit);
+    background-image: url("../../icons/stack.svg#feature-fit");
   }
 
   &--energy {
-    background-image: url(../../icons/stack.svg#feature-energy);
+    background-image: url("../../icons/stack.svg#feature-energy");
   }
 
   &--ecology {
-    background-image: url(../../icons/stack.svg#feature-ecology);
+    background-image: url("../../icons/stack.svg#feature-ecology");
   }
 
   @media (min-width: $tablet-width) {

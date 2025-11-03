@@ -1,6 +1,22 @@
+.no-ui-slider--disabled {
+  background-color: $basic-gray;
+}
+
+.no-ui-slider--disabled .noUi-handle {
+  border-color: $basic-gray;
+
+  cursor: default;
+}
+
+.no-ui-slider--disabled .noUi-connects,
+.no-ui-slider--disabled .noUi-connect {
+  background-color: $basic-gray;
+}
+
 .noUi-target {
   height: 4px;
   width: 100%;
+  padding: 0 8px;
   margin-top: 30px;
   margin-bottom: 34px;
 
@@ -9,11 +25,38 @@
 }
 
 .noUi-handle {
+  position: absolute;
   max-width: 24px;
   max-height: 24px;
 
   border: 2px solid $lighter-primary;
   border-radius: 50%;
+
+  cursor: pointer;
+}
+
+.noUi-handle:hover .noUi-touch-area::after,
+.noUi-handle:focus .noUi-touch-area::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+
+  background-color: rgba(120, 89, 207, 0.25);
+}
+
+.noUi-handle:focus-visible {
+  outline: none;
+}
+
+.noUi-handle:active .noUi-touch-area::after {
+  background-color: $basic-primary;
 }
 
 .noUi-horizontal .noUi-handle {
@@ -87,5 +130,30 @@
   &::placeholder {
     color: $basic-gray;
   }
+
+  &:focus {
+    border-color: $darker-primary;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:disabled {
+    border-color: $light-gray;
+    background-color: $lightest-gray;
+    color: $basic-gray;
+  }
+}
+
+.no-ui-slider__input::-webkit-outer-spin-button,
+.no-ui-slider__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.no-ui-slider__input {
+  -moz-appearance: textfield;
+  appearance: textfield;
 }
 

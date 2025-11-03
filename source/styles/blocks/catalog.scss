@@ -45,8 +45,7 @@
     display: grid;
     grid-template-columns: 318px 1fr;
     grid-template-rows: 32px repeat(auto-fit, minmax(460px, 1fr));
-    column-gap: 30px;
-    row-gap: 26px;
+    gap: 26px 30px;
   }
 }
 
@@ -78,12 +77,36 @@
   color: $basic-black;
 }
 
+.catalog__select-wrapper {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+
+    width: 10px;
+    height: 10px;
+
+    background-image: url("../../icons/stack.svg#tick");
+    background-repeat: no-repeat;
+    pointer-events: none;
+  }
+
+  &:focus-within::after {
+    transform: translateY(-50%) rotate(180deg);
+  }
+}
+
 .catalog__select {
   width: 165px;
   padding: 4px 30px 4px 10px;
 
   appearance: none;
   border: none;
+  border-radius: 4px;
 
   font-family: $primary-font;
   font-style: normal;
@@ -93,10 +116,16 @@
   color: $basic-primary;
 
   background-color: transparent;
-  background-image: url("../../icons/stack.svg#tick");
-  background-size: 10px 10px;
-  background-position: 145px center;
-  background-repeat: no-repeat;
+
+  cursor: pointer;
+
+  &:hover {
+    background-color: $basic-secondary;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
 }
 
 .catalog__list {

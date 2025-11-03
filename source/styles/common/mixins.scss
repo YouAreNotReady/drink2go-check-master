@@ -29,9 +29,15 @@
   font-weight: 400;
   color: $basic-white;
 
+  cursor: pointer;
+
   &:focus,
   &:hover {
     background-color: $lighter-primary;
+  }
+
+  &:focus-visible {
+    outline: none;
   }
 
   &:active {
@@ -40,6 +46,7 @@
 
   &:disabled {
     background-color: $basic-gray;
+    cursor: default;
   }
 }
 
@@ -54,11 +61,17 @@
   font-weight: 400;
   color: $basic-primary;
 
+  cursor: pointer;
+
   &:focus,
   &:hover {
     background-color: $lighter-primary;
 
     color: $basic-white;
+  }
+
+  &:focus-visible {
+    outline: none;
   }
 
   &:active {
@@ -67,5 +80,7 @@
 
   &:disabled {
     background-color: $light-gray;
+    color: $basic-white;
+    cursor: default;
   }
 }
