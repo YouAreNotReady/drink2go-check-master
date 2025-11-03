@@ -76,3 +76,28 @@
     margin-left: 162px;
   }
 }
+
+.main-header__toggle {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+
+  display: block;
+  min-width: 60px;
+  min-height: 60px;
+  padding: 22px;
+
+  border: none;
+  background-color: transparent;
+
+  background-image: url("../../icons/stack.svg#icon-burger");
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+
+  @media (min-width: $tablet-width) {
+    display: none;
+  }
+}
